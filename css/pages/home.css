@@ -1,0 +1,184 @@
+/* Home Page Specific Styles */
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    overflow: hidden;
+}
+
+/* Categories Section */
+.categories-section {
+    padding: var(--space-xxl) 0;
+    background-color: var(--background-white);
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: var(--space-lg);
+}
+
+/* Products Section */
+.products-section {
+    padding: var(--space-xxl) 0;
+    background-color: #f8f9fa;
+}
+
+/* Trending Products */
+.trending-products {
+    background: var(--background-light);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-xl);
+}
+
+.load-more-btn {
+    margin-top: var(--space-xl);
+    padding: 12px 30px;
+    border: 2px solid var(--primary-color);
+    background: transparent;
+    color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.load-more-btn:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* Campaign Section */
+.campaign-section {
+    padding: var(--space-xxl) 0;
+    background-color: var(--background-white);
+}
+
+.campaign-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: repeat(2, 300px);
+    gap: var(--space-lg);
+}
+
+.campaign-item.large {
+    grid-row: span 2;
+}
+
+/* Blog Section */
+.blog-section {
+    padding: var(--space-xxl) 0;
+    background-color: #f8f9fa;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-xl);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hero-section {
+        height: 60vh;
+        min-height: 400px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-md);
+    }
+
+    .campaign-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, 250px);
+    }
+
+    .campaign-item.large {
+        grid-row: span 1;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+    }
+}
+
+@media (max-width: 480px) {
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .campaign-grid {
+        grid-template-rows: repeat(4, 200px);
+    }
+}
+
+/* Section Spacing */
+.hero-section + .categories-section {
+    margin-top: 0;
+}
+
+/* Animation Classes */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.animate-on-scroll.in-view {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Stagger Animation */
+.stagger-animation .category-item,
+.stagger-animation .product-item,
+.stagger-animation .blog-item {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.stagger-animation.in-view .category-item,
+.stagger-animation.in-view .product-item,
+.stagger-animation.in-view .blog-item {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.stagger-animation.in-view .category-item:nth-child(1),
+.stagger-animation.in-view .product-item:nth-child(1),
+.stagger-animation.in-view .blog-item:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.stagger-animation.in-view .category-item:nth-child(2),
+.stagger-animation.in-view .product-item:nth-child(2),
+.stagger-animation.in-view .blog-item:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.stagger-animation.in-view .category-item:nth-child(3),
+.stagger-animation.in-view .product-item:nth-child(3),
+.stagger-animation.in-view .blog-item:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.stagger-animation.in-view .category-item:nth-child(4),
+.stagger-animation.in-view .product-item:nth-child(4) {
+    transition-delay: 0.4s;
+}
+
+.stagger-animation.in-view .category-item:nth-child(5),
+.stagger-animation.in-view .product-item:nth-child(5) {
+    transition-delay: 0.5s;
+}
+
+.stagger-animation.in-view .category-item:nth-child(6),
+.stagger-animation.in-view .product-item:nth-child(6) {
+    transition-delay: 0.6s;
+}

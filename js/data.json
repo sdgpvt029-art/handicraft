@@ -1,0 +1,323 @@
+[
+  {
+    "id": "pottery-001",
+    "name": "Handcrafted Ceramic Vase",
+    "category": "pottery",
+    "price": 45.99,
+    "oldPrice": 55.99,
+    "discount": 18,
+    "rating": 4.8,
+    "reviewCount": 127,
+    "description": "Beautiful handcrafted ceramic vase with unique glazing patterns. Perfect for fresh flowers or as a standalone decorative piece.",
+    "images": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1544262881-6213ba1b10e0?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "isHot": true,
+    "tags": ["ceramic", "vase", "home decor", "pottery"]
+  },
+  {
+    "id": "jewelry-001",
+    "name": "Sterling Silver Hammered Ring",
+    "category": "jewelry",
+    "price": 78.50,
+    "oldPrice": null,
+    "discount": 0,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "description": "Elegant sterling silver ring with hammered texture finish. Handcrafted by skilled artisans using traditional techniques.",
+    "images": [
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "isHot": false,
+    "tags": ["sterling silver", "ring", "hammered", "jewelry"]
+  },
+  {
+    "id": "textiles-001",
+    "name": "Hand-Woven Cotton Throw Blanket",
+    "category": "textiles",
+    "price": 92.00,
+    "oldPrice": 115.00,
+    "discount": 20,
+    "rating": 4.7,
+    "reviewCount": 156,
+    "description": "Soft and cozy hand-woven cotton throw blanket with traditional patterns. Made from organic cotton using sustainable practices.",
+    "images": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "isHot": false,
+    "tags": ["cotton", "throw blanket", "hand-woven", "organic"]
+  },
+  {
+    "id": "wood-001",
+    "name": "Carved Wooden Bowl Set",
+    "category": "wood crafts",
+    "price": 65.99,
+    "oldPrice": 79.99,
+    "discount": 18,
+    "rating": 4.6,
+    "reviewCount": 203,
+    "description": "Set of three carved wooden bowls made from sustainable bamboo. Perfect for serving salads, fruits, or as decorative pieces.",
+    "images": [
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "isHot": false,
+    "tags": ["wooden bowls", "bamboo", "carved", "sustainable"]
+  },
+  {
+    "id": "art-001",
+    "name": "Abstract Canvas Wall Art",
+    "category": "art & decor",
+    "price": 125.00,
+    "oldPrice": null,
+    "discount": 0,
+    "rating": 4.8,
+    "reviewCount": 74,
+    "description": "Original abstract painting on canvas featuring warm earth tones. Each piece is unique and signed by the artist.",
+    "images": [
+      "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "isHot": true,
+    "tags": ["abstract art", "canvas", "painting", "wall art"]
+  },
+  {
+    "id": "leather-001",
+    "name": "Handcrafted Leather Wallet",
+    "category": "leather goods",
+    "price": 89.99,
+    "oldPrice": 109.99,
+    "discount": 18,
+    "rating": 4.9,
+    "reviewCount": 312,
+    "description": "Premium leather wallet handcrafted from full-grain leather. Features multiple card slots and a secure money clip.",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "isHot": false,
+    "tags": ["leather wallet", "full-grain", "handcrafted", "premium"]
+  },
+  {
+    "id": "pottery-002",
+    "name": "Rustic Clay Coffee Mug",
+    "category": "pottery",
+    "price": 28.50,
+    "oldPrice": 35.00,
+    "discount": 19,
+    "rating": 4.5,
+    "reviewCount": 94,
+    "description": "Rustic clay coffee mug with a comfortable handle and earthy finish. Perfect for your morning coffee or evening tea.",
+    "images": [
+      "https://images.unsplash.com/photo-1544262881-6213ba1b10e0?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "isHot": false,
+    "tags": ["clay mug", "coffee mug", "rustic", "pottery"]
+  },
+  {
+    "id": "jewelry-002",
+    "name": "Handmade Beaded Bracelet",
+    "category": "jewelry",
+    "price": 42.00,
+    "oldPrice": null,
+    "discount": 0,
+    "rating": 4.7,
+    "reviewCount": 167,
+    "description": "Delicate beaded bracelet made with natural gemstones and sterling silver components. Each bracelet is unique.",
+    "images": [
+      "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "isHot": false,
+    "tags": ["beaded bracelet", "gemstones", "sterling silver", "handmade"]
+  },
+  {
+    "id": "pottery-003",
+    "name": "Artisan Dinner Plate Set",
+    "category": "pottery",
+    "price": 156.00,
+    "oldPrice": 195.00,
+    "discount": 20,
+    "rating": 4.8,
+    "reviewCount": 89,
+    "description": "Set of 6 artisan dinner plates with unique glazing. Food-safe ceramic construction with dishwasher-safe finish.",
+    "images": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": false,
+    "featured": false,
+    "isNew": false,
+    "isHot": false,
+    "tags": ["dinner plates", "ceramic", "glazed", "food-safe"]
+  },
+  {
+    "id": "wood-002",
+    "name": "Live Edge Cutting Board",
+    "category": "wood crafts",
+    "price": 75.50,
+    "oldPrice": null,
+    "discount": 0,
+    "rating": 4.9,
+    "reviewCount": 145,
+    "description": "Beautiful live edge cutting board made from sustainable hardwood. Treated with food-safe mineral oil finish.",
+    "images": [
+      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "isHot": false,
+    "tags": ["cutting board", "live edge", "hardwood", "food-safe"]
+  },
+  {
+    "id": "textiles-002",
+    "name": "Macrame Wall Hanging",
+    "category": "textiles",
+    "price": 68.99,
+    "oldPrice": 85.00,
+    "discount": 19,
+    "rating": 4.6,
+    "reviewCount": 78,
+    "description": "Intricate macrame wall hanging made with natural cotton cord. Adds bohemian charm to any room.",
+    "images": [
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "isHot": true,
+    "tags": ["macrame", "wall hanging", "cotton cord", "bohemian"]
+  },
+  {
+    "id": "art-002",
+    "name": "Ceramic Sculpture",
+    "category": "art & decor",
+    "price": 195.00,
+    "oldPrice": null,
+    "discount": 0,
+    "rating": 4.9,
+    "reviewCount": 32,
+    "description": "Contemporary ceramic sculpture with flowing organic forms. Each piece is kiln-fired and glazed by hand.",
+    "images": [
+      "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "isHot": false,
+    "tags": ["ceramic sculpture", "contemporary", "kiln-fired", "organic"]
+  },
+  {
+    "id": "leather-002",
+    "name": "Artisan Leather Journal",
+    "category": "leather goods",
+    "price": 95.00,
+    "oldPrice": 120.00,
+    "discount": 21,
+    "rating": 4.8,
+    "reviewCount": 256,
+    "description": "Hand-bound leather journal with aged paper and brass closure. Perfect for writing, sketching, or as a gift.",
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "isHot": false,
+    "tags": ["leather journal", "hand-bound", "aged paper", "brass closure"]
+  },
+  {
+    "id": "jewelry-003",
+    "name": "Copper Wire Wrapped Pendant",
+    "category": "jewelry",
+    "price": 55.00,
+    "oldPrice": null,
+    "discount": 0,
+    "rating": 4.7,
+    "reviewCount": 143,
+    "description": "Unique copper wire wrapped pendant with natural stone center. Includes adjustable cord chain.",
+    "images": [
+      "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "isHot": false,
+    "tags": ["copper pendant", "wire wrapped", "natural stone", "cord chain"]
+  },
+  {
+    "id": "wood-003",
+    "name": "Handcarved Wooden Spoon Set",
+    "category": "wood crafts",
+    "price": 38.99,
+    "oldPrice": 45.99,
+    "discount": 15,
+    "rating": 4.5,
+    "reviewCount": 189,
+    "description": "Set of 4 handcarved wooden spoons made from cherry wood. Smooth finish perfect for cooking and serving.",
+    "images": [
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "isHot": false,
+    "tags": ["wooden spoons", "handcarved", "cherry wood", "cooking utensils"]
+  },
+  {
+    "id": "textiles-003",
+    "name": "Handwoven Table Runner",
+    "category": "textiles",
+    "price": 72.50,
+    "oldPrice": 90.00,
+    "discount": 19,
+    "rating": 4.8,
+    "reviewCount": 95,
+    "description": "Elegant handwoven table runner with geometric patterns. Made from sustainable hemp and cotton blend.",
+    "images": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=400&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=400&h=400&fit=crop&crop=center"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "isHot": false,
+    "tags": ["table runner", "handwoven", "hemp", "geometric"]
+  }
+]
+

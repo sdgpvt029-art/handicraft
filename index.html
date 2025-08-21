@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Handmade crafts and artisan products - Discover unique pottery, jewelry, textiles, wood crafts, art & decor, and leather goods">
+    <title>Artisan Crafts | Handmade Products</title>
+
+    <!-- External Libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/css/glide.core.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/css/glide.theme.min.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <div class="header-logo">
+                    <a href="index.html" class="logo">ARTISAN CRAFTS</a>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="header-nav" role="navigation">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link active">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="shop.html" class="nav-link">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="blog.html" class="nav-link">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Header Actions -->
+                <div class="header-actions">
+                    <button class="header-btn" id="searchBtn" aria-label="Search">
+                        <i class="bi bi-search"></i>
+                    </button>
+                    <button class="header-btn" aria-label="Account">
+                        <i class="bi bi-person"></i>
+                    </button>
+                    <button class="header-btn" aria-label="Wishlist">
+                        <i class="bi bi-heart"></i>
+                    </button>
+                    <button class="header-btn cart-btn" id="cartBtn" aria-label="Shopping Cart">
+                        <i class="bi bi-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Menu">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-content">
+                <div class="mobile-menu-header">
+                    <span class="logo">ARTISAN CRAFTS</span>
+                    <button class="mobile-menu-close" id="mobileMenuClose">
+                        <i class="bi bi-x"></i>
+                    </button>
+                </div>
+                <nav class="mobile-nav">
+                    <ul class="mobile-nav-list">
+                        <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+                        <li><a href="shop.html" class="mobile-nav-link">Shop</a></li>
+                        <li><a href="blog.html" class="mobile-nav-link">Blog</a></li>
+                        <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main role="main">
+        <!-- Hero Slider -->
+        <section class="hero-section">
+            <div class="hero-slider" id="heroSlider">
+                <div class="hero-slide active" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1920') center/cover;">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Handcrafted with Love</h1>
+                            <p class="hero-text">Discover unique artisan crafts made by skilled craftspeople around the world.</p>
+                            <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-slide" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1544962503-4d6effbc2306?w=1920') center/cover;">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Artisan Pottery Collection</h1>
+                            <p class="hero-text">Beautiful handmade pottery pieces to enhance your home.</p>
+                            <a href="shop.html?category=pottery" class="btn btn-primary">Explore Pottery</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-slide" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1920') center/cover;">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Handmade Jewelry</h1>
+                            <p class="hero-text">Unique jewelry pieces crafted with precision and care.</p>
+                            <a href="shop.html?category=jewelry" class="btn btn-primary">View Collection</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Controls -->
+            <button class="slider-btn prev-btn" id="prevBtn" aria-label="Previous slide">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+            <button class="slider-btn next-btn" id="nextBtn" aria-label="Next slide">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+
+            <!-- Slider Dots -->
+            <div class="slider-dots">
+                <button class="dot active" data-slide="0"></button>
+                <button class="dot" data-slide="1"></button>
+                <button class="dot" data-slide="2"></button>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section" aria-labelledby="categories-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="categories-heading" class="section-title">Shop by Category</h2>
+                    <a href="shop.html" class="section-link">View All Categories <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-item" data-category="pottery">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=200&h=200&fit=crop&crop=center" alt="Pottery">
+                            <div class="category-overlay">
+                                <span class="category-count">24 Products</span>
+                                <a href="shop.html?category=pottery" class="btn btn-white btn-sm">Shop Now</a>
+                            </div>
+                        </div>
+                        <h3 class="category-name">Pottery</h3>
+                    </div>
+                    <div class="category-item" data-category="jewelry">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=200&h=200&fit=crop&crop=center" alt="Jewelry">
+                            <div class="category-overlay">
+                                <span class="category-count">18 Products</span>
+                                <a href="shop.html?category=jewelry" class="btn btn-white btn-sm">Shop Now</a>
+                            </div>
+                        </div>
+                        <h3 class="category-name">Jewelry</h3>
+                    </div>
+                    <div class="category-item" data-category="textiles">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=200&h=200&fit=crop&crop=center" alt="Textiles">
+                            <div class="category-overlay">
+                                <span class="category-count">15 Products</span>
+                                <a href="shop.html?category=textiles" class="btn btn-white btn-sm">Shop Now</a>
+                            </div>
+                        </div>
+                        <h3 class="category-name">Textiles</h3>
+                    </div>
+                    <div class="category-item" data-category="wood">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=200&h=200&fit=crop&crop=center" alt="Wood Crafts">
+                            <div class="category-overlay">
+                                <span class="category-count">12 Products</span>
+                                <a href="shop.html?category=wood" class="btn btn-white btn-sm">Shop Now</a>
+                            </div>
+                        </div>
+                        <h3 class="category-name">Wood Crafts</h3>
+                    </div>
+                    <div class="category-item" data-category="art">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=200&h=200&fit=crop&crop=center" alt="Art & Decor">
+                            <div class="category-overlay">
+                                <span class="category-count">21 Products</span>
+                                <a href="shop.html?category=art" class="btn btn-white btn-sm">Shop Now</a>
+                            </div>
+                        </div>
+                        <h3 class="category-name">Art & Decor</h3>
+                    </div>
+                    <div class="category-item" data-category="leather">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=200&h=200&fit=crop&crop=center" alt="Leather Goods">
+                            <div class="category-overlay">
+                                <span class="category-count">9 Products</span>
+                                <a href="shop.html?category=leather" class="btn btn-white btn-sm">Shop Now</a>
+                            </div>
+                        </div>
+                        <h3 class="category-name">Leather Goods</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="products-section featured-products" aria-labelledby="products-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="products-heading" class="section-title">Featured Products</h2>
+                    <a href="shop.html" class="section-link">View All Products <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="glide" id="productsCarousel">
+                    <div class="glide__track" data-glide-el="track">
+                        <ul class="glide__slides" id="productsList">
+                            <!-- Products will be inserted here by JavaScript -->
+                        </ul>
+                    </div>
+                    <div class="glide__arrows" data-glide-el="controls">
+                        <button class="glide__arrow glide__arrow--left" data-glide-dir="<">
+                            <i class="bi bi-chevron-left"></i>
+                        </button>
+                        <button class="glide__arrow glide__arrow--right" data-glide-dir=">">
+                            <i class="bi bi-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Featured Products Grid View -->
+                <div class="products-grid-view" id="featuredProductsGrid">
+                    <!-- Additional featured products will be displayed here -->
+                </div>
+
+                <div class="text-center section-footer">
+                    <button class="btn btn-outline load-more-btn" id="loadMoreFeatured">Load More Featured</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Products -->
+        <section class="products-section trending-products" aria-labelledby="trending-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="trending-heading" class="section-title">Trending Now</h2>
+                    <a href="shop.html" class="section-link">View All Trending <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="products-grid" id="trendingProductsGrid">
+                    <!-- Trending products will be inserted here by JavaScript -->
+                </div>
+                <div class="text-center">
+                    <button class="btn btn-outline load-more-btn" id="loadMoreTrending">Load More Products</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Campaign Section -->
+        <section class="campaign-section">
+            <div class="container">
+                <div class="campaign-grid">
+                    <div class="campaign-item large" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600') center/cover;">
+                        <div class="campaign-content">
+                            <h3 class="campaign-title">Summer Collection</h3>
+                            <p class="campaign-text">Discover our latest handmade pieces</p>
+                            <a href="shop.html" class="btn btn-white">
+                                Shop Now <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="campaign-item" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1544962503-4d6effbc2306?w=400') center/cover;">
+                        <div class="campaign-content">
+                            <h3 class="campaign-title">Pottery Sale</h3>
+                            <p class="campaign-text">Up to 30% off</p>
+                            <a href="shop.html?category=pottery" class="btn btn-white">
+                                Shop <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="campaign-item" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400') center/cover;">
+                        <div class="campaign-content">
+                            <h3 class="campaign-title">Jewelry</h3>
+                            <p class="campaign-text">Handcrafted pieces</p>
+                            <a href="shop.html?category=jewelry" class="btn btn-white">
+                                Explore <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="campaign-item" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400') center/cover;">
+                        <div class="campaign-content">
+                            <h3 class="campaign-title">Textiles</h3>
+                            <p class="campaign-text">Premium fabrics</p>
+                            <a href="shop.html?category=textiles" class="btn btn-white">
+                                View <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest from Blog Section -->
+        <section class="blog-section" aria-labelledby="blog-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="blog-heading" class="section-title">Latest from Blog</h2>
+                    <a href="blog.html" class="section-link">View All Posts <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="blog-grid">
+                    <article class="blog-item">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=250&fit=crop" alt="The Art of Handmade Pottery">
+                            <div class="blog-category">Pottery</div>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">
+                                <a href="blog.html?article=pottery-techniques">The Art of Handmade Pottery: Timeless Techniques</a>
+                            </h3>
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="bi bi-calendar"></i> March 15, 2024</span>
+                                <span class="blog-author"><i class="bi bi-person"></i> Sarah Chen</span>
+                                <span class="blog-comments"><i class="bi bi-chat"></i> 12 Comments</span>
+                            </div>
+                            <p class="blog-excerpt">Discover the ancient techniques behind beautiful handmade pottery and learn how modern artisans are keeping these traditions alive...</p>
+                            <a href="blog.html?article=pottery-techniques" class="blog-link">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-item">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=250&fit=crop" alt="Jewelry Making Tips">
+                            <div class="blog-category">Jewelry</div>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">
+                                <a href="blog.html?article=jewelry-making-tips">Jewelry Making Tips for Beginners</a>
+                            </h3>
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="bi bi-calendar"></i> March 12, 2024</span>
+                                <span class="blog-author"><i class="bi bi-person"></i> Maria Rodriguez</span>
+                                <span class="blog-comments"><i class="bi bi-chat"></i> 8 Comments</span>
+                            </div>
+                            <p class="blog-excerpt">Learn the basics of creating beautiful handmade jewelry pieces with our comprehensive guide for beginners...</p>
+                            <a href="blog.html?article=jewelry-making-tips" class="blog-link">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-item">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=250&fit=crop" alt="Sustainable Textile Crafts">
+                            <div class="blog-category">Textiles</div>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">
+                                <a href="blog.html?article=sustainable-textiles">Sustainable Textile Crafts for Modern Living</a>
+                            </h3>
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="bi bi-calendar"></i> March 8, 2024</span>
+                                <span class="blog-author"><i class="bi bi-person"></i> James Wilson</span>
+                                <span class="blog-comments"><i class="bi bi-chat"></i> 15 Comments</span>
+                            </div>
+                            <p class="blog-excerpt">Exploring eco-friendly approaches to textile crafting and design that help preserve our environment...</p>
+                            <a href="blog.html?article=sustainable-textiles" class="blog-link">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-item">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=250&fit=crop" alt="Wood Carving Basics">
+                            <div class="blog-category">Wood Crafts</div>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">
+                                <a href="blog.html?article=wood-carving-basics">Wood Carving Basics: Your First Project</a>
+                            </h3>
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="bi bi-calendar"></i> March 5, 2024</span>
+                                <span class="blog-author"><i class="bi bi-person"></i> David Thompson</span>
+                                <span class="blog-comments"><i class="bi bi-chat"></i> 6 Comments</span>
+                            </div>
+                            <p class="blog-excerpt">Start your wood carving journey with simple projects and essential tools that every beginner should know...</p>
+                            <a href="blog.html?article=wood-carving-basics" class="blog-link">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-item">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=250&fit=crop" alt="Home Decor Trends">
+                            <div class="blog-category">Decor</div>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">
+                                <a href="blog.html?article=home-decor-trends">Handmade Home Decor Trends 2024</a>
+                            </h3>
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="bi bi-calendar"></i> March 1, 2024</span>
+                                <span class="blog-author"><i class="bi bi-person"></i> Emma Johnson</span>
+                                <span class="blog-comments"><i class="bi bi-chat"></i> 20 Comments</span>
+                            </div>
+                            <p class="blog-excerpt">Discover the latest trends in handmade home decor and how to incorporate artisan pieces into your living space...</p>
+                            <a href="blog.html?article=home-decor-trends" class="blog-link">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-item">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=250&fit=crop" alt="Leather Crafting Guide">
+                            <div class="blog-category">Leather</div>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">
+                                <a href="blog.html?article=leather-crafting-guide">Complete Guide to Leather Crafting</a>
+                            </h3>
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="bi bi-calendar"></i> February 28, 2024</span>
+                                <span class="blog-author"><i class="bi bi-person"></i> Michael Brown</span>
+                                <span class="blog-comments"><i class="bi bi-chat"></i> 9 Comments</span>
+                            </div>
+                            <p class="blog-excerpt">Everything you need to know about working with leather, from selecting materials to finishing techniques...</p>
+                            <a href="blog.html?article=leather-crafting-guide" class="blog-link">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="text-center section-footer">
+                    <button class="btn btn-outline load-more-btn" id="loadMoreBlog">Load More Articles</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Newsletter -->
+                    <div class="footer-section">
+                        <h3 class="footer-title">Newsletter</h3>
+                        <p class="footer-text">Subscribe to get updates about new products and offers</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="footer-section">
+                        <h3 class="footer-title">Contact</h3>
+                        <div class="contact-info">
+                            <p><i class="bi bi-telephone"></i> +1 (555) 123-4567</p>
+                            <p><i class="bi bi-envelope"></i> info@artisancrafts.com</p>
+                            <p><i class="bi bi-geo-alt"></i> 123 Craft Street, Art City</p>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-section">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                            <li><a href="terms.html">Terms of Service</a></li>
+                            <li><a href="shipping.html">Shipping Info</a></li>
+                            <li><a href="returns.html">Returns</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- App Download -->
+                    <div class="footer-section">
+                        <h3 class="footer-title">Download App</h3>
+                        <div class="app-links">
+                            <a href="#" class="app-link">
+                                <i class="bi bi-apple"></i> iOS App
+                            </a>
+                            <a href="#" class="app-link">
+                                <i class="bi bi-google-play"></i> Android App
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2024 Artisan Crafts. All rights reserved.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                    <div class="payment-methods">
+                        <i class="bi bi-credit-card"></i>
+                        <i class="bi bi-paypal"></i>
+                        <span>Visa</span>
+                        <span>Mastercard</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal -->
+    <div class="modal-overlay" id="searchModal">
+        <div class="modal-content search-modal">
+            <div class="modal-header">
+                <h3>Search Products</h3>
+                <button class="modal-close" id="searchModalClose">
+                    <i class="bi bi-x"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="search-form">
+                    <input type="text" placeholder="Search for products..." class="search-input" id="searchInput">
+                    <button class="search-btn">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+                <div class="search-results" id="searchResults">
+                    <!-- Search results will be inserted here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Modal -->
+    <div class="modal-overlay newsletter-modal" id="newsletterModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Get 10% Off Your First Order!</h3>
+                <button class="modal-close" id="newsletterModalClose">
+                    <i class="bi bi-x"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>Subscribe to our newsletter and receive exclusive offers and updates about new handmade products.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                    <button type="submit" class="btn btn-primary">Get Discount</button>
+                </form>
+                <label class="checkbox-label">
+                    <input type="checkbox" id="dontShowAgain">
+                    Don't show this again
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <!-- External Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide"></script>
+
+    <!-- Custom Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

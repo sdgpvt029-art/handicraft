@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Artisan Crafts</title>
+    <meta name="description" content="Read about handmade crafts, techniques, and artisan stories">
+    
+    <!-- External CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="header-logo">
+                    <a href="index.html" class="logo">ARTISAN CRAFTS</a>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="header-nav" role="navigation">
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="shop.html" class="nav-link">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="blog.html" class="nav-link active">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Header Actions -->
+                <div class="header-actions">
+                    <button class="header-action" id="searchBtn" aria-label="Search">
+                        <i class="bi bi-search"></i>
+                    </button>
+                    <a href="login.html" class="header-action" aria-label="Account">
+                        <i class="bi bi-person"></i>
+                    </a>
+                    <a href="wishlist.html" class="header-action" aria-label="Wishlist">
+                        <i class="bi bi-heart"></i>
+                        <span class="action-count" id="wishlistCount">0</span>
+                    </a>
+                    <a href="cart.html" class="header-action" aria-label="Shopping Cart">
+                        <i class="bi bi-bag"></i>
+                        <span class="action-count" id="cartCount">0</span>
+                    </a>
+                    
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li class="current">Blog</li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="blog-container">
+            <div class="container">
+                <h1 class="page-title">Artisan Craft Blog</h1>
+                <p class="page-subtitle">Discover techniques, stories, and inspiration from the world of handmade crafts</p>
+                
+                <!-- Blog Posts Grid -->
+                <div class="blog-posts-grid">
+                    <article class="blog-post-item featured">
+                        <div class="blog-post-image">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=400&fit=crop" alt="The Art of Handmade Pottery">
+                            <div class="blog-category">Featured</div>
+                        </div>
+                        <div class="blog-post-content">
+                            <h2 class="blog-post-title">
+                                <a href="blog-post.html?id=pottery-techniques">The Art of Handmade Pottery: Timeless Techniques</a>
+                            </h2>
+                            <div class="blog-post-meta">
+                                <span><i class="bi bi-calendar"></i> March 15, 2024</span>
+                                <span><i class="bi bi-person"></i> Sarah Chen</span>
+                                <span><i class="bi bi-chat"></i> 12 Comments</span>
+                            </div>
+                            <p class="blog-post-excerpt">Discover the ancient techniques behind beautiful handmade pottery and learn how modern artisans are keeping these traditions alive in today's world...</p>
+                            <a href="blog-post.html?id=pottery-techniques" class="blog-read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-post-item">
+                        <div class="blog-post-image">
+                            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=250&fit=crop" alt="Jewelry Making Tips">
+                            <div class="blog-category">Jewelry</div>
+                        </div>
+                        <div class="blog-post-content">
+                            <h3 class="blog-post-title">
+                                <a href="blog-post.html?id=jewelry-tips">Jewelry Making Tips for Beginners</a>
+                            </h3>
+                            <div class="blog-post-meta">
+                                <span><i class="bi bi-calendar"></i> March 12, 2024</span>
+                                <span><i class="bi bi-person"></i> Maria Rodriguez</span>
+                            </div>
+                            <p class="blog-post-excerpt">Learn the basics of creating beautiful handmade jewelry pieces with our comprehensive guide...</p>
+                            <a href="blog-post.html?id=jewelry-tips" class="blog-read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-post-item">
+                        <div class="blog-post-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=250&fit=crop" alt="Sustainable Textiles">
+                            <div class="blog-category">Textiles</div>
+                        </div>
+                        <div class="blog-post-content">
+                            <h3 class="blog-post-title">
+                                <a href="blog-post.html?id=sustainable-textiles">Sustainable Textile Crafts for Modern Living</a>
+                            </h3>
+                            <div class="blog-post-meta">
+                                <span><i class="bi bi-calendar"></i> March 8, 2024</span>
+                                <span><i class="bi bi-person"></i> James Wilson</span>
+                            </div>
+                            <p class="blog-post-excerpt">Exploring eco-friendly approaches to textile crafting and design...</p>
+                            <a href="blog-post.html?id=sustainable-textiles" class="blog-read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                
+                <!-- Load More -->
+                <div class="text-center">
+                    <button class="btn btn-outline load-more-btn" id="loadMoreBlog">Load More Articles</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Artisan Crafts. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

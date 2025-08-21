@@ -1,0 +1,320 @@
+/* Modal Dialog Styles */
+.newsletter-modal .modal-content {
+    max-width: 500px;
+    text-align: center;
+}
+
+.newsletter-modal .modal-header {
+    background: linear-gradient(135deg, var(--primary-color), #ff4757);
+    color: white;
+    border-bottom: none;
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+.newsletter-modal .modal-header h3 {
+    color: white;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.newsletter-modal .modal-close {
+    color: white;
+    opacity: 0.8;
+}
+
+.newsletter-modal .modal-close:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    opacity: 1;
+}
+
+.newsletter-modal .modal-body {
+    padding: var(--space-xxl) var(--space-lg) var(--space-lg);
+}
+
+.newsletter-modal .modal-body p {
+    font-size: 1rem;
+    color: var(--text-light);
+    margin-bottom: var(--space-xl);
+    line-height: 1.6;
+}
+
+/* Newsletter Form in Modal */
+.newsletter-modal .newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    margin-bottom: var(--space-lg);
+}
+
+.newsletter-modal .newsletter-input {
+    padding: 15px;
+    border: 2px solid var(--border-color);
+    border-radius: 30px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.newsletter-modal .newsletter-input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(229, 20, 20, 0.1);
+}
+
+.newsletter-modal .btn {
+    padding: 15px 30px;
+    font-size: 1rem;
+    border-radius: 30px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+/* Checkbox Label */
+.newsletter-modal .checkbox-label {
+    justify-content: center;
+    font-size: 0.875rem;
+    color: var(--text-light);
+}
+
+.newsletter-modal .checkbox-label input {
+    width: auto;
+    margin-right: var(--space-sm);
+}
+
+/* Success Message */
+.newsletter-success {
+    display: none;
+    text-align: center;
+    padding: var(--space-xl);
+}
+
+.newsletter-success.active {
+    display: block;
+}
+
+.newsletter-success-icon {
+    font-size: 3rem;
+    color: var(--success-color);
+    margin-bottom: var(--space-lg);
+}
+
+.newsletter-success-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: var(--space-sm);
+}
+
+.newsletter-success-text {
+    color: var(--text-light);
+}
+
+/* Modal Animation */
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8) translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes modalSlideOut {
+    from {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.8) translateY(-50px);
+    }
+}
+
+.modal-overlay.entering .modal-content {
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+.modal-overlay.leaving .modal-content {
+    animation: modalSlideOut 0.3s ease-out;
+}
+
+/* Special Offer Modal */
+.offer-modal .modal-header {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.offer-modal .modal-body {
+    position: relative;
+    overflow: hidden;
+}
+
+.offer-modal .modal-body::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="confetti" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="%23ff6b35"/><circle cx="15" cy="15" r="1" fill="%23e51414"/><circle cx="10" cy="18" r="1" fill="%234CAF50"/></pattern></defs><rect width="100" height="100" fill="url(%23confetti)" opacity="0.1"/></svg>') repeat;
+    animation: confetti 20s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes confetti {
+    from {
+        transform: translateX(-20px) translateY(-20px);
+    }
+    to {
+        transform: translateX(20px) translateY(20px);
+    }
+}
+
+.offer-modal .modal-body > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Discount Badge */
+.discount-badge {
+    position: absolute;
+    top: -10px;
+    right: var(--space-lg);
+    background-color: var(--primary-color);
+    color: white;
+    padding: var(--space-sm) var(--space-md);
+    border-radius: 50px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    transform: rotate(15deg);
+    box-shadow: 0 5px 15px rgba(229, 20, 20, 0.3);
+    animation: bounce 2s infinite;
+    z-index: 10;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: rotate(15deg) translateY(0);
+    }
+    40% {
+        transform: rotate(15deg) translateY(-10px);
+    }
+    60% {
+        transform: rotate(15deg) translateY(-5px);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .newsletter-modal .modal-content {
+        width: 95%;
+        margin: var(--space-lg);
+    }
+    
+    .newsletter-modal .modal-header h3 {
+        font-size: 1.25rem;
+    }
+    
+    .newsletter-modal .modal-body {
+        padding: var(--space-lg) var(--space-md);
+    }
+    
+    .newsletter-modal .newsletter-form {
+        gap: var(--space-sm);
+    }
+    
+    .newsletter-modal .newsletter-input,
+    .newsletter-modal .btn {
+        padding: 12px 20px;
+        font-size: 0.875rem;
+    }
+    
+    .discount-badge {
+        font-size: 1.25rem;
+        padding: var(--space-xs) var(--space-sm);
+        right: var(--space-md);
+    }
+}
+
+/* Privacy Notice */
+.privacy-notice {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    margin-top: var(--space-md);
+    line-height: 1.4;
+}
+
+.privacy-notice a {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+/* Email Validation */
+.newsletter-input.invalid {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(229, 20, 20, 0.1);
+}
+
+.newsletter-input.valid {
+    border-color: var(--success-color);
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.email-error {
+    color: var(--primary-color);
+    font-size: 0.8rem;
+    margin-top: var(--space-xs);
+    display: none;
+}
+
+.email-error.show {
+    display: block;
+}
+
+/* Modal Close Animation */
+.modal-overlay.closing {
+    animation: fadeOut 0.3s ease-out;
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+/* Backdrop Blur Effect */
+.modal-overlay {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* Modal Content Shadow */
+.modal-content {
+    box-shadow: 
+        0 25px 50px -12px rgba(0, 0, 0, 0.25),
+        0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+/* Loading State */
+.newsletter-form.loading .btn {
+    opacity: 0.7;
+    cursor: not-allowed;
+    position: relative;
+}
+
+.newsletter-form.loading .btn::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    margin: auto;
+    border: 2px solid transparent;
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}

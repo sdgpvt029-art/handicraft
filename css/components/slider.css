@@ -1,0 +1,198 @@
+/* Hero Slider Styles */
+.hero-slider {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+}
+
+.hero-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-slide.active {
+    opacity: 1;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: var(--space-xl);
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: var(--space-lg);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: slideInFromLeft 1s ease-out;
+}
+
+.hero-text {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-xl);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    animation: slideInFromRight 1s ease-out 0.3s both;
+}
+
+.hero-content .btn {
+    animation: fadeIn 1s ease-out 0.6s both;
+    font-size: 1rem;
+    padding: 15px 30px;
+}
+
+/* Slider Controls */
+.slider-controls {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 var(--space-lg);
+    z-index: 10;
+}
+
+.slider-btn {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 2px solid white;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+    backdrop-filter: blur(10px);
+}
+
+.slider-btn:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+.slider-btn i {
+    font-size: 1.25rem;
+}
+
+/* Slider Dots */
+.slider-dots {
+    position: absolute;
+    bottom: var(--space-xl);
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: var(--space-md);
+    z-index: 10;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.dot.active,
+.dot:hover {
+    background-color: white;
+    transform: scale(1.2);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-text {
+        font-size: 1rem;
+    }
+    
+    .hero-content {
+        padding: var(--space-lg);
+    }
+    
+    .slider-controls {
+        padding: 0 var(--space-md);
+    }
+    
+    .slider-btn {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .slider-btn i {
+        font-size: 1rem;
+    }
+    
+    .slider-dots {
+        bottom: var(--space-lg);
+    }
+    
+    .dot {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .hero-content .btn {
+        padding: 12px 24px;
+        font-size: 0.875rem;
+    }
+}
+
+/* Slider Animation Effects */
+.hero-slide.slide-in-right {
+    animation: slideInFromRight 0.8s ease-out;
+}
+
+.hero-slide.slide-in-left {
+    animation: slideInFromLeft 0.8s ease-out;
+}
+
+.hero-slide.fade-in {
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* Auto-play indicator */
+.slider-progress {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    background-color: var(--primary-color);
+    transition: width 5s linear;
+    z-index: 10;
+}
+
+.slider-progress.active {
+    width: 100%;
+}
+
+.slider-progress.reset {
+    width: 0;
+    transition: none;
+}

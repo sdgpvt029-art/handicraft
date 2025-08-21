@@ -1,0 +1,242 @@
+/* Footer Styles */
+.footer {
+    background-color: #1a1a1a;
+    color: white;
+    margin-top: var(--space-xxl);
+}
+
+.footer-top {
+    padding: var(--space-xxl) 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-xl);
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: var(--space-lg);
+    color: white;
+}
+
+.footer-text {
+    color: #cccccc;
+    margin-bottom: var(--space-lg);
+    line-height: 1.6;
+}
+
+/* Newsletter Form */
+.newsletter-form {
+    display: flex;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+}
+
+.newsletter-input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #444;
+    border-radius: var(--border-radius);
+    background-color: #2a2a2a;
+    color: white;
+    font-size: 0.875rem;
+}
+
+.newsletter-input::placeholder {
+    color: #888;
+}
+
+.newsletter-input:focus {
+    border-color: var(--primary-color);
+    background-color: #333;
+}
+
+/* Contact Info */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.contact-info p {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    color: #cccccc;
+    margin: 0;
+}
+
+.contact-info i {
+    color: var(--primary-color);
+    font-size: 1.125rem;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.footer-links a {
+    color: #cccccc;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+/* App Links */
+.app-links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.app-link {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    background-color: #2a2a2a;
+    border-radius: var(--border-radius);
+    color: #cccccc;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.app-link:hover {
+    background-color: #333;
+    color: white;
+}
+
+.app-link i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    padding: var(--space-lg) 0;
+    border-top: 1px solid #333;
+    background-color: #111;
+}
+
+.footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+}
+
+.copyright {
+    color: #888;
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #2a2a2a;
+    border-radius: 50%;
+    color: #cccccc;
+    font-size: 1.125rem;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Payment Methods */
+.payment-methods {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    color: #888;
+    font-size: 0.875rem;
+}
+
+.payment-methods i {
+    font-size: 1.5rem;
+    color: #cccccc;
+}
+
+.payment-methods span {
+    padding: 4px 8px;
+    background-color: #2a2a2a;
+    border-radius: var(--border-radius);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+    }
+    
+    .footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-md);
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+    
+    .app-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    .payment-methods {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* Newsletter Modal Checkbox */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-top: var(--space-lg);
+    color: #666;
+    cursor: pointer;
+    font-size: 0.875rem;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
